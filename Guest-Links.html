@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NH • Personal invitations</title>
+<style>*{box-sizing:border-box}body{background:#173e35;color:#153e32;font:17px/1.45 system-ui;margin:0}main{margin:6vh auto;padding:6%;background:#fff6e6;max-width:620px}h1{font:40px Georgia;color:#852e39}label{display:block;margin-top:18px}input,button,select,textarea{background:#fffaf1;border:1px solid #ba8a51;padding:13px;border-radius:8px;font:inherit;width:100%;color:inherit}button{margin:15px auto;background:#852e39;color:white;cursor:pointer}small{display:block}a{color:inherit}</style>
+<main><small>3DOTCREATIVES · HOST TOOL</small><h1>A personal invitation</h1>
+<p>Use the guest-accessible version of your invitation. Adding a name cannot grant access to a private review link.</p>
+<form><label>Invitation URL <input type="url" id="site" required placeholder="https://…"></label>
+<label>Guest or family name <input id="who" maxlength="58" required placeholder="Mehta Parivaar"></label>
+<label>First language <select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option></select></label>
+<button>Make invitation link</button></form>
+<div id="result" hidden><textarea readonly rows="4"></textarea><button id="copy">Copy link</button><a target="_blank" rel="noreferrer">Preview greeting</a></div>
+<small>The name appears in the link and inside the card. Anyone receiving the link can read it. This tool keeps no guest list.</small></main>
+<script>
+const el=s=>document.querySelector(s);
+el('form').onsubmit=e=>{
+ e.preventDefault();
+ const u=new URL(el('#site').value);
+ if(!['https:','http:'].includes(u.protocol)||u.username||u.password||!el('#who').value.trim()){alert('Enter a valid website and name.');return}
+ u.searchParams.set('lang',el('#lang').value);
+ u.hash=new URLSearchParams({guest:el('#who').value.trim()}).toString();
+ el('textarea').value=u.href;el('a').href=u.href;el('#result').hidden=false;el('#copy').textContent='Copy link';
+};
+el('form').oninput=()=>el('#result').hidden=true;
+el('#copy').onclick=async()=>{el('textarea').select();try{await navigator.clipboard.writeText(el('textarea').value);el('#copy').textContent='Copied'}catch{el('#copy').textContent='Select Copy on your device'}};
+</script></html>

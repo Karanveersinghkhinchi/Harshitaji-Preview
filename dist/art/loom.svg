@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 208" width="160" height="208">
+<defs>
+<g id="bud" fill="none" stroke="#deb771" stroke-width=".8" stroke-linejoin="round">
+<path d="M0 39Q-9 17 0 4T0-17M0 31Q-21 13 -13 2Q-3 7 -5 23M-4 19Q-11 2 -20 3Q-20 15 -4 19M-3 24Q8 9 18 15Q10 24 -3 24M-3 24L13 16M-3 11Q12 12 12-4Q-1 0 -3 11"/>
+<path d="M0-13Q-12-16-15-30Q-7-30-4-26L0-38L4-26Q8-32 15-30Q14-19 0-13ZM0-13Q-6-19-4-26M0-13Q6-19 4-26M0-13V-31M-4-14Q-15-13-19-23L-12-21M4-14Q15-13 19-23L12-21"/>
+<circle cy="43" r="1.6"/><circle cx="21" cy="4" r="1.4"/><circle cx="-24" cy="-5" r="1.4"/>
+</g></defs>
+<use href="#bud" x="40" y="51"/><use href="#bud" x="120" y="155"/>
+</svg>

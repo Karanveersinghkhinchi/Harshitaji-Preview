@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156" height="94" viewBox="-78 -80 156 94">
+  <title>Lavender and cream silk fan</title>
+  <defs>
+    <linearGradient id="lilac" x2="1" y2=".2"><stop stop-color="#876090"/><stop offset=".58" stop-color="#dfc5ed"/><stop offset="1" stop-color="#aa85c3"/></linearGradient>
+    <linearGradient id="cream" x2="1" y2=".25"><stop stop-color="#dfb878"/><stop offset=".55" stop-color="#fff9e7"/><stop offset="1" stop-color="#ffe7ac"/></linearGradient>
+    <g id="pleat" stroke="#a16e37" stroke-width="1.4">
+      <path d="M0 0L-11.25-71Q0-80 11.25-71Z"/>
+      <path d="M-10-64Q0-72 10-64M-8-51Q0-57 8-51M-5-32Q0-36 5-32" fill="none"/>
+      <path d="M0-46Q-9-41 0-37Q9-41 0-46" fill="#fef1c2"/>
+      <path d="M0-63l4 5-4 4-4-4Z" fill="#ab5c69"/>
+      <path d="M0 0V-29" stroke="#fff5cf"/>
+    </g>
+    <g id="folds">
+      <use xlink:href="#pleat" transform="rotate(18)" fill="url(#cream)"/>
+      <use xlink:href="#pleat" transform="rotate(36)" fill="url(#lilac)"/>
+      <use xlink:href="#pleat" transform="rotate(54)" fill="url(#cream)"/>
+      <use xlink:href="#pleat" transform="rotate(72)" fill="url(#lilac)"/>
+      <path d="M-3 2L72-12" stroke="#ab6d30" stroke-width="4"/>
+    </g>
+  </defs>
+  <use xlink:href="#folds"/><use xlink:href="#folds" transform="scale(-1 1)"/>
+  <use xlink:href="#pleat" fill="url(#lilac)"/>
+  <circle r="8" fill="#ffdf99" stroke="#ac6d30" stroke-width="2"/>
+  <circle r="4.4" fill="#953a55"/>
+</svg>

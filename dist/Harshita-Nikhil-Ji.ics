@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3dotcreatives//NH 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nh27-nathdwara-0@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270130T023000Z
+SUMMARY:Harshita & Nikhil Ji - Vinayak Sthapana
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-1@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270130T050000Z
+SUMMARY:Harshita & Nikhil Ji - Kalash
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-2@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270130T060000Z
+SUMMARY:Harshita & Nikhil Ji - THE ROYAL CARNIVAL
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-3@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270130T093000Z
+SUMMARY:Harshita & Nikhil Ji - Sagai Dastur
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-4@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270130T133000Z
+SUMMARY:Harshita & Nikhil Ji - Sangeet
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-5@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270131T060000Z
+SUMMARY:Harshita & Nikhil Ji - Mayra
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-7@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270131T113000Z
+SUMMARY:Harshita & Nikhil Ji - Baraat Welcome & Blessing
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-6@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270131T123000Z
+SUMMARY:Harshita & Nikhil Ji - Blessing & Dinner
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-8@3dotcreatives.in
+DTSTAMP:20261223T170000Z
+SEQUENCE:1
+DTSTART:20270131T181500Z
+SUMMARY:Harshita & Nikhil Ji - Pheras
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Raja
+ sthan
+END:VEVENT
+END:VCALENDAR

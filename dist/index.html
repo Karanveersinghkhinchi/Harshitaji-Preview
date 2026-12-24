@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173e35">
+<meta name="robots" content="noindex,nofollow">
+<title>Harshita &amp; Nikhil Ji · 30 &amp; 31 January 2027 · Nathdwara</title>
+<link rel="preload" href="art/lily-gate.svg" as="image">
+<link rel="preload" href="art/olive-wax.png" as="image">
+<link rel="preload" href="art/garden.webp" as="image">
+<link rel="preload" href="fonts/CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin>
+<script>document.documentElement.classList.add('sealed')</script>
+<link rel="stylesheet" href="paper.css">
+<link rel="stylesheet" href="hn-layers.css">
+<script src="feature-config.js"></script>
+<script src="hn-access.js"></script>
+<script defer src="hn-watermark.js"></script>
+<script defer src="stage.js"></script>
+<script defer src="soundtrack.js"></script>
+<script defer src="invitation.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="sprig" viewBox="0 0 140 32">
+<g fill="none" stroke="currentColor" stroke-width="1.25"><path d="M2 16C42 15 64 12 88 17S118 15 127 16M55 15C72 14 76 6 66 6S62 15 71 11M70 15C87 20 79 28 72 25S73 19 76 21"/>
+<path fill="currentColor" d="M37 15Q20 7 17 12Q22 16 37 15M48 16Q35 24 27 20Q34 17 48 16M95 17Q88 5 77 6Q82 14 95 17M105 18Q100 30 87 27Q92 20 105 18M114 17Q101 7 98 11T114 17M114 17Q108 19 107 24Q114 24 120 17M120 16Q130 10 137 16Q129 23 120 16"/></g></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3V7M17 3V7M3 10H21M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></symbol>
+<symbol id="note" viewBox="0 0 24 24"><path d="M9 18V6l11-3v12M9 9l11-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/></symbol>
+<symbol id="letter" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7M3 18l6-6m6 0 6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<!-- The supplied monogram forms the high and low edges of the wax impression. -->
+<filter id="imprint" color-interpolation-filters="sRGB">
+  <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0   -.4 -1.5 -.3 1.97 0" result="shape"/>
+  <feOffset in="shape" dx="0.6" dy="-0.85" result="lit"/>
+  <feOffset in="shape" dx="-0.55" dy="0.9" result="depth"/>
+  <feFlood flood-color="#f3f6d9" flood-opacity=".92"/>
+  <feComposite in2="lit" operator="in" result="light"/>
+  <feFlood flood-color="#1b2217"/>
+  <feComposite in2="depth" operator="in" result="dark"/>
+  <feFlood flood-color="#556047"/>
+  <feComposite in2="shape" operator="in" result="face"/>
+  <feMerge><feMergeNode in="dark"/><feMergeNode in="light"/><feMergeNode in="face"/></feMerge>
+</filter>
+</defs></svg>
+<audio id="score" preload="none" playsinline src="music/chaap-tilak.mp3"></audio>
+<div class="book">
+<header class="cover" id="cover" tabindex="-1">
+<div class="painting">
+<div class="portrait" aria-hidden="true"></div><div class="sky" aria-hidden="true"></div>
+<div class="petals" aria-hidden="true"></div>
+<div class="titles">
+<div class="kicker" data-hi="मंगल परिणय">The wedding of</div>
+<h1><span data-hi="हर्षिता">Harshita</span><i class="ornament"><svg><use href="#sprig"/></svg><span data-hi="संग">&amp;</span><svg><use href="#sprig"/></svg></i><span data-hi="निखिल जी">Nikhil Ji</span></h1>
+<div class="dates" data-hi="३० और ३१ जनवरी २०२७">30 &amp; 31 January 2027</div>
+<div class="place" data-hi="नाथद्वारा • राजस्थान">Nathdwara · Rajasthan</div>
+</div>
+<div class="openbox"><button id="continue" aria-label="Read invitation"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></button></div>
+</div>
+<button id="enter" class="gate" aria-label="Open invitation with music">
+  <span class="leaf left" aria-hidden="true">
+    <span class="wax"><img src="art/nh.webp" alt="" draggable="false"></span>
+  </span>
+  <span class="leaf right" aria-hidden="true"></span>
+  <span class="initials" lang="en" aria-hidden="true">N <i>&amp;</i> H</span>
+  <span class="tap" data-hi="खोलने के लिए छुएँ">Tap to open</span>
+</button>
+</header>
+<div class="toolbar">
+<button id="agenda"><svg class="ic"><use href="#calendar"/></svg><span data-hi="कार्यक्रम">Schedule</span></button>
+<div class="controls"><button id="language" lang="hi">हिन्दी</button><button id="sound" aria-pressed="false" aria-label="Play music"><svg class="ic"><use href="#note"/></svg></button></div>
+<div class="meter"></div></div>
+<main>
+<section class="welcome paper" id="welcome" tabindex="-1">
+<img alt="Nikhil Ji &amp; Harshita" class="crest" src="art/nh.webp">
+<p class="mantra" lang="hi">॥ सादर जय जिनेन्द्र ॥</p>
+<h2 id="guest" hidden></h2>
+<p class="invite" data-hi="लोढ़ा एवं सुराणा परिवार आपको सपरिवार हर्षिता और &lt;span class='honorific'&gt;निखिल जी&lt;/span&gt; के मंगल परिणय में सादर आमंत्रित करते हैं।">The Lodha and Surana families invite you and your loved ones to celebrate the wedding of Harshita and <span class="honorific">Nikhil Ji</span>.</p>
+<div class="parents"><div><em data-hi="हर्षिता लोढ़ा">Harshita Lodha</em><span data-hi="सुपुत्री श्रीमती रेखा एवं श्री अशोक कुमार लोढ़ा">Daughter of Rekha &amp; Ashok Kumar Lodha</span></div><b>❦</b>
+<div><em data-hi="निखिल जी सुराणा">Nikhil Ji Surana</em><span data-hi="सुपुत्र श्रीमती रेखा एवं श्री सुनील जी सुराणा">Son of Rekha &amp; Sunil Surana</span></div></div>
+<p class="padharo" lang="hi">पधारो सा</p>
+<p class="welcome-line" data-hi="आपके आगमन से हमारा उत्सव पूर्ण होगा।">Your presence will make our celebration complete.</p>
+<div class="rule"></div>
+<div class="kicker" id="until" data-hi="फेरों तक">Until the pheras</div>
+<div id="clock" role="timer"></div>
+<button class="link" id="viewFolio" data-hi="हिन्दी निमंत्रण पत्र देखें">Read the Hindi invitation</button>
+</section>
+<div id="events"></div>
+<section id="album" class="paper">
+<div class="kicker" data-hi="यादों का झरोखा">A little keepsake</div>
+<h2 data-hi="हम दोनों">The two of us</h2>
+<div id="keepsake">
+<button id="openPhoto" disabled aria-label="Enlarge photograph"><img id="memory" alt="Harshita and Nikhil Ji by a window" src="photos/3777.webp" loading="lazy" decoding="async"></button>
+<canvas width="540" height="810" aria-hidden="true"></canvas>
+</div>
+<button class="link" id="reveal" data-hi="तस्वीर देखने के लिए रगड़ें या यहाँ छुएँ">Rub the pattern or tap here to reveal</button>
+<div class="galleryNav"><button id="prev" aria-label="Previous photo">‹</button><span id="photoNum"></span><button id="next" aria-label="Next photo">›</button></div>
+<button class="link" id="albumBtn" data-hi="सभी १७ तस्वीरें देखें">View all 17 photographs</button>
+</section>
+<section id="visit" class="paper">
+<div class="kicker" data-hi="सभी कार्यक्रमों का स्थान">All celebrations at</div>
+<h2 data-hi="द मारुति नन्दन ग्रेण्ड होटल">The Maruti Nandan<br>Grand Hotel</h2>
+<p data-hi="एन एच ०८, राबचा, नाथद्वारा, राजस्थान">NH 08, Rabcha, Nathdwara, Rajasthan</p>
+<div class="actions"><a class="seal maps" target="_blank" rel="noreferrer" data-hi="गूगल मैप्स पर खोजें">Find on Google Maps</a>
+<button class="link save" data-hi="कैलेंडर में जोड़ें">Add to calendar</button></div>
+<div class="rule"></div>
+<p class="blessing" lang="hi">आपका आगमन ही सर्वश्रेष्ठ उपहार है।</p>
+<p data-hi="स्नेह सहित">With love,</p>
+<h2 class="signature" data-hi="हर्षिता और निखिल जी">Harshita &amp; Nikhil Ji</h2>
+<button class="link" id="again" data-hi="फिर से खोलें">Back to the cover</button>
+</section>
+</main>
+</div>
+<dialog id="sheet" aria-labelledby="sheetTitle"><div class="modalHead"><h2 id="sheetTitle"></h2><button class="circle" aria-label="Close"><svg class="ic"><use href="#close"/></svg></button></div><div id="contents"></div></dialog>
+<noscript><p>30 &amp; 31 January 2027 · The Maruti Nandan Grand Hotel, NH 08, Rabcha, Nathdwara. <a href="art/folio-007.jpg">Wedding card</a></p></noscript>
+</body></html>
